@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "createardunautics:block/monitor"},
+    "facing=east": {"model": "createardunautics:block/monitor", "y": 90},
+    "facing=south": {"model": "createardunautics:block/monitor", "y": 180},
+    "facing=west": {"model": "createardunautics:block/monitor", "y": 270}
+  }
+}

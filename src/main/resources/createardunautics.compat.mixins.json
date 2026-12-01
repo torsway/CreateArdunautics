@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.createardunautics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "priority": 5000,
+  "client": [
+    "SynaxisForeignCameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

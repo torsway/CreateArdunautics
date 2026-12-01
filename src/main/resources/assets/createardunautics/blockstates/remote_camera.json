@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": {"model": "createardunautics:block/cam"},
+    "facing=south": {"model": "createardunautics:block/cam", "y": 180},
+    "facing=west": {"model": "createardunautics:block/cam", "y": 270},
+    "facing=east": {"model": "createardunautics:block/cam", "y": 90},
+    "facing=up": {"model": "createardunautics:block/cam", "x": 270},
+    "facing=down": {"model": "createardunautics:block/cam", "x": 90}
+  }
+}

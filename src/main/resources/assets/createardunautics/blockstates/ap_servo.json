@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "createardunautics:block/servo", "x": 270 },
+    "axis=z": { "model": "createardunautics:block/servo" },
+    "axis=x": { "model": "createardunautics:block/servo", "y": 90 }
+  }
+}

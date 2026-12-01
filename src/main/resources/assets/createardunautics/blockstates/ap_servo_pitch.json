@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "createardunautics:block/ap_servo_pitch", "x": 270 },
+    "axis=z": { "model": "createardunautics:block/ap_servo_pitch" },
+    "axis=x": { "model": "createardunautics:block/ap_servo_pitch", "y": 90 }
+  }
+}

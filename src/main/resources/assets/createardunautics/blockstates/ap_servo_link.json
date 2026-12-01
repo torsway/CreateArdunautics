@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "createardunautics:block/ap_servo_link" },
+    "facing=south": { "model": "createardunautics:block/ap_servo_link", "y": 180 },
+    "facing=west": { "model": "createardunautics:block/ap_servo_link", "y": 270 },
+    "facing=east": { "model": "createardunautics:block/ap_servo_link", "y": 90 },
+    "facing=up": { "model": "createardunautics:block/ap_servo_link", "x": 270 },
+    "facing=down": { "model": "createardunautics:block/ap_servo_link", "x": 90 }
+  }
+}

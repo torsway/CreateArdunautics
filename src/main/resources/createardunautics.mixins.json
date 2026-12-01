@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.createardunautics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "priority": 5000,
+  "mixins": [
+    "SableCameraTrackingMixin"
+  ],
+  "client": [
+    "OptionsServerViewAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

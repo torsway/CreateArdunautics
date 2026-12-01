@@ -1,0 +1,74 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"render_type": "minecraft:cutout",
+	"texture_size": [32, 32],
+	"textures": {
+		"12": "createardunautics:block/blockpilot/texturedf",
+		"13": "create:block/link_base_powered",
+		"particle": "create:block/redstone_bridge"
+	},
+	"elements": [
+		{
+			"name": "Controller",
+			"from": [2, 0, 2],
+			"to": [14, 3, 14],
+			"faces": {
+				"north": {"uv": [0.5, 5.5, 7.5, 7], "texture": "#13"},
+				"east": {"uv": [8.5, 0.5, 15.5, 2], "texture": "#13"},
+				"south": {"uv": [0.5, 4.5, 7.5, 6], "texture": "#13"},
+				"west": {"uv": [8.5, 0.5, 15.5, 2], "texture": "#13"},
+				"up": {"uv": [0.5, 0.5, 7.5, 7.5], "rotation": 270, "texture": "#13"},
+				"down": {"uv": [10, 5, 16, 11], "rotation": 90, "texture": "#13"}
+			}
+		},
+		{
+			"from": [3.5, 2.5, 3.5],
+			"to": [12.5, 3.5, 12.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2.5, 0, -1]},
+			"faces": {
+				"north": {"uv": [4.5, 0, 9, 0.5], "texture": "#12"},
+				"east": {"uv": [4.5, 0.5, 9, 1], "texture": "#12"},
+				"south": {"uv": [4.5, 1, 9, 1.5], "texture": "#12"},
+				"west": {"uv": [4.5, 1.5, 9, 2], "texture": "#12"},
+				"up": {"uv": [2.5, 2, 14, 14], "rotation": 270, "texture": "#12"},
+				"down": {"uv": [0, 4.5, 4.5, 9], "texture": "#12"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, 1.5, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"rotation": [-90, 90, 0],
+			"translation": [0, 0, -4],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

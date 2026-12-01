@@ -1,0 +1,46 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"2": "createardunautics:block/blockpilot/texture11",
+		"particle": "create:block/brass_casing"
+	},
+	"elements": [
+		{
+			"name": "14",
+			"from": [-5, 0, -1],
+			"to": [5, 1, 1],
+			"faces": {
+				"north": {"uv": [2.5, 14, 7.5, 14.5], "texture": "#2"},
+				"east": {"uv": [8, 12, 8.5, 11], "rotation": 90, "texture": "#2"},
+				"south": {"uv": [4.5, 1, 9.5, 1.5], "texture": "#2"},
+				"west": {"uv": [1, 10, 1.5, 9], "rotation": 90, "texture": "#2"},
+				"up": {"uv": [4.5, 14, 12.5, 15], "texture": "#2"},
+				"down": {"uv": [14, 6.5, 14.5, 7], "texture": "#2"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "Antenna",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": []
+		},
+		{
+			"name": "Body",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": []
+		},
+		{
+			"name": "Keys",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0]
+		}
+	]
+}
